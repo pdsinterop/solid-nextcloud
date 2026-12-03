@@ -189,7 +189,9 @@ class ServerControllerTest extends TestCase
 				}
 			);
 			$config->method('setAppValue')->willReturnCallback(
-				function ($app, $key, $value) use (&$appValues) { $appValues[$key] = $value; }
+				function ($app, $key, $value) use (&$appValues) {
+					$appValues[$key] = $value;
+				}
 			);
 			$config->method('getUserValue')->willReturnArgument(3);
 			$parameters[self::provideConstructorParameterIndex()['config'][0]] = $config;
