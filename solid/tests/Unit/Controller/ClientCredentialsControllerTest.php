@@ -31,16 +31,22 @@ class ClientCredentialsControllerTest extends TestCase
 			fn ($app, $key, $default = '') => $this->appValues[$key] ?? $default
 		);
 		$config->method('setAppValue')->willReturnCallback(
-			function ($app, $key, $value) { $this->appValues[$key] = $value; }
+			function ($app, $key, $value) {
+				$this->appValues[$key] = $value;
+			}
 		);
 		$config->method('deleteAppValue')->willReturnCallback(
-			function ($app, $key) { unset($this->appValues[$key]); }
+			function ($app, $key) {
+				unset($this->appValues[$key]);
+			}
 		);
 		$config->method('getUserValue')->willReturnCallback(
 			fn ($user, $app, $key, $default = '') => $this->userValues["$user/$key"] ?? $default
 		);
 		$config->method('setUserValue')->willReturnCallback(
-			function ($user, $app, $key, $value) { $this->userValues["$user/$key"] = $value; }
+			function ($user, $app, $key, $value) {
+				$this->userValues["$user/$key"] = $value;
+			}
 		);
 
 		$urlGenerator = $this->createMock(IURLGenerator::class);
