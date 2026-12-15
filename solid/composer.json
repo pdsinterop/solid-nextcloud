@@ -30,7 +30,7 @@
         "lcobucci/jwt": "^5.6",
         "pdsinterop/flysystem-nextcloud": "v0.5.0",
         "pdsinterop/flysystem-rdf": "^0.7",
-        "pdsinterop/solid-auth": "dev-main#3d2e8d0e7708968c83c6c5488159d20e34d234bc",
+        "pdsinterop/solid-auth": "dev-main#518faa84fdb785920227f1f980297b469e2d3759",
         "pdsinterop/solid-crud": "^0.10",
         "phrity/websocket": "^3.5",
         "sweetrdf/easyrdf": ">=1.15.0 <1.16.0"

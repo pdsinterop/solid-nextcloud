@@ -4,7 +4,7 @@
         "Read more about it at https://getcomposer.org/doc/01-basic-usage.md#installing-dependencies",
         "This file is @generated automatically"
     ],
-    "content-hash": "06cc6df978507c711e4304155aef277b",
+    "content-hash": "bfb6bcaef17b0c5da5d7ec0c53c829e7",
     "packages": [
         {
             "name": "brick/math",
@@ -1088,12 +1088,12 @@
             "source": {
                 "type": "git",
                 "url": "https://github.com/pdsinterop/php-solid-auth.git",
-                "reference": "3d2e8d0e7708968c83c6c5488159d20e34d234bc"
+                "reference": "518faa84fdb785920227f1f980297b469e2d3759"
             },
             "dist": {
                 "type": "zip",
-                "url": "https://api.github.com/repos/pdsinterop/php-solid-auth/zipball/3d2e8d0e7708968c83c6c5488159d20e34d234bc",
-                "reference": "3d2e8d0e7708968c83c6c5488159d20e34d234bc",
+                "url": "https://api.github.com/repos/pdsinterop/php-solid-auth/zipball/518faa84fdb785920227f1f980297b469e2d3759",
+                "reference": "518faa84fdb785920227f1f980297b469e2d3759",
                 "shasum": ""
             },
             "require": {
@@ -1132,7 +1132,7 @@
                 "issues": "https://github.com/pdsinterop/php-solid-auth/issues",
                 "source": "https://github.com/pdsinterop/php-solid-auth/tree/main"
             },
-            "time": "2026-12-15T16:09:58+00:00"
+            "time": "2026-12-15T16:18:34+00:00"
         },
         {
             "name": "pdsinterop/solid-crud",
