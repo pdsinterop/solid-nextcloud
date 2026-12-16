@@ -5,3 +5,4 @@ COOKIE_TYPE=nextcloud-compatible
 USERNAME=alice
 PASSWORD=alice123
 PUBSUB_URL=https://pubsub:8080
+ALLOW_INSECURE_TLS=1

@@ -37,6 +37,9 @@ trait DpopFactoryTrait
             'key_ops' => ['verify']
         ];
         $dpop->keyCache = [$this->urlGenerator->getBaseUrl() => [$serverJwk]];
+        if (getenv('ALLOW_INSECURE_TLS') == 1) { // used in the CI with self-signed certificates;
+            $dpop->allowInsecureTls();
+        }
         return $dpop;
     }
 
