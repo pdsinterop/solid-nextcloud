@@ -28,9 +28,9 @@
         "ext-openssl": "*",
         "laminas/laminas-diactoros": "^3.8",
         "lcobucci/jwt": "^5.6",
-        "pdsinterop/flysystem-nextcloud": "v0.5.0",
+        "pdsinterop/flysystem-nextcloud": "v0.5.1",
         "pdsinterop/flysystem-rdf": "^0.7",
-        "pdsinterop/solid-auth": "dev-main#cbb2fa14bdc43eda9697f70e28afb5cfc500bf24",
+        "pdsinterop/solid-auth": "^0.17.1",
         "pdsinterop/solid-crud": "^0.10",
         "phrity/websocket": "^3.5",
         "sweetrdf/easyrdf": ">=1.15.0 <1.16.0"
